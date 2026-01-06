@@ -1,0 +1,101 @@
+
+/*  ----------------------------------- workspace---------------------------------------- */
+/* main div where table info is displayed */
+#tbl_container
+{    
+    width: 100%;
+    max-height: 93%;
+    overflow: auto;
+    overflow-y:auto;
+    padding: 1%;
+}
+
+/* div in workspace for a single table info, with close button */
+.tbl_expanded{
+    width: max-content;
+    border: 2px solid black;
+    margin: 5%;
+    padding: 0.5%;
+}
+#close_btn {
+    float:right;
+    display:inline-block;
+    padding:2px 5px;    
+}
+
+/* -------------------------------------------------------------------------------- */
+
+/*under SQL query--> its a div under div which contains table data rows */
+#table_data_print_area{
+    overflow: auto;
+    margin: 1%;
+}
+
+/* --------------------------------------------------------------------------------- */
+.table
+{
+    width: 200px;
+    border: 1px solid black;
+    font-size: smaller;
+    text-align: center;
+}
+
+td
+{
+    width: 20px;
+    height: 20px;
+    background-color: #ccc;   
+    white-space: nowrap;
+    
+}
+
+#Query_box{
+    color: black;
+    text-align:start;
+}
+
+#id_sql_query{
+    width: 800px;
+              
+}
+
+/* 
+#tbl_row_div{
+    margin: 0%;
+    padding: 0%;
+} */
+
+
+
+img[title]:hover::after{
+    color: tomato;
+}
+
+
+
+a.tooltip_ {
+    border-bottom: 1px dashed;
+    text-decoration: none;
+    color: black;
+  }
+  a.tooltip_:hover {
+    cursor: help;
+    position: relative;
+  }
+  a.tooltip_ span {
+    display: none;
+  }
+  a.tooltip_:hover span {
+    border: #666 2px dotted;
+    padding: 5px 20px 5px 5px;
+    display: block;
+    z-index: 100;
+    background: #e3e3e3;
+    left: 0px;
+    margin: 15px;
+    width: 300px;
+    position: absolute;
+    top: 15px;
+    text-decoration: none;
+    color: black;
+  }
